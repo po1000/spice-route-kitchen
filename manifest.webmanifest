@@ -1,0 +1,11 @@
+{
+  "name": "Spice Route Kitchen",
+  "short_name": "Spice Kitchen",
+  "description": "Solve puzzles, stock your kitchen and cook African and Asian dishes.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffd166",
+  "theme_color": "#ef5b3b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
